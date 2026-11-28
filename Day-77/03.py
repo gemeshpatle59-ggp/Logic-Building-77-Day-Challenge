@@ -18,6 +18,7 @@ def longest_unique_word_character(sen):
             freq[char] = 1
 
         if valid and len(word) > len(unique_word):
+
             unique_word = word
 
     return unique_word
