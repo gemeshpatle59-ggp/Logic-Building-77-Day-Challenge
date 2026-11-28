@@ -11,6 +11,7 @@ def maximum_frequency(nums):
         else:
             freq[i] = 1
 
+
     max_freq = 0
 
     for i in freq:
