@@ -1,6 +1,7 @@
 #  Find the sum of all digits that occur exactly once.
 
 
+
 def sum_of_digits_occur_once(nums):
 
     freq = {}
