@@ -13,7 +13,6 @@ def minimum_frequency(nums):
 
     min_freq = len(nums)
 
-
     for i in freq:
         if freq[i] < min_freq:
             min_freq = freq[i]
