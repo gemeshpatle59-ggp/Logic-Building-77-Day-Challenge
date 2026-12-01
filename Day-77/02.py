@@ -9,8 +9,6 @@ def distinct_digit(num):
     while num > 0:
         x = num % 10
 
-
-
         if x in digits:
             distinct += 1
             digits.remove(x)
