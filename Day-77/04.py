@@ -17,6 +17,7 @@ def maximum_frequency(nums):
         if freq[i] > max_freq:
             max_freq = freq[i]
 
+
     result = []
 
     for i in freq:
