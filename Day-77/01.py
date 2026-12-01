@@ -8,7 +8,6 @@ def sum_of_digits_occur_once(nums):
     total = 0
 
     while nums > 0:
-
         last_digit = nums % 10
 
         if last_digit not in freq:
