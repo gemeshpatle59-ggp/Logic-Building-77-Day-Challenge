@@ -12,6 +12,7 @@ def longest_unique_word_character(sen):
         for char in word:
 
             if char in freq:
+
                 valid = False
                 break
 
