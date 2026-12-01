@@ -5,6 +5,7 @@ def distinct_digit(num):
     distinct = 0
     digits = [0,1,2,3,4,5,6,7,8,9,]
 
+
     while num > 0:
         x = num % 10
 
