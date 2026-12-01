@@ -19,6 +19,7 @@ def minimum_frequency(nums):
 
     result = []
 
+
     for i in freq:
         if freq[i] == min_freq:
             result.append(i)
